@@ -1,3 +1,4 @@
+import utils.session
 import numpy as np
 import config
 import elements as el
